@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>META IT SCHOOL</title>
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
+body{background:#0d0d18;color:white}
+header{
+background:#151525;padding:22px 6%;
+display:flex;justify-content:space-between;
+align-items:center;flex-wrap:wrap;gap:18px;
+position:sticky;top:0;z-index:100;
+border-bottom:1px solid #393052
+}
+.logo{font-size:25px;font-weight:bold;color:#a855f7}
+nav{display:flex;gap:22px;flex-wrap:wrap}
+nav a{color:#ddd;text-decoration:none;font-size:14px;font-weight:bold}
+nav a:hover,nav a.active{color:#a855f7}
+.page{display:none;min-height:80vh;padding:55px 7%}
+.page.active{display:block}
+.hero{
+min-height:440px;border-radius:20px;padding:65px;
+display:flex;align-items:center;
+background:linear-gradient(90deg,#151525,#30204b);
+}
+.hero-content{max-width:650px}
+.hero h1{font-size:55px;margin-bottom:20px}
+.hero h1 span{color:#a855f7}
+.hero p{color:#ccc;line-height:1.8;margin-bottom:25px}
+.btn{
+background:#9333ea;color:white;padding:14px 25px;
+border:0;border-radius:8px;cursor:pointer;
+font-weight:bold;text-decoration:none;display:inline-block
+}
+.btn:hover{background:#b66aff}
+h2{text-align:center;font-size:35px;margin:25px 0 35px}
+h2 span{color:#a855f7}
+.container{max-width:1150px;margin:auto}
+.cards{
+display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
+gap:22px
+}
+.card{
+background:#191929;padding:25px;border-radius:14px;
+border:1px solid #393052;transition:.3s
+}
+.card:hover{transform:translateY(-7px);border-color:#a855f7}
+.card h3{margin:15px 0;color:#c084fc}
+.card p{color:#bbb;line-height:1.7}
+.icon{font-size:42px}
+.teacher img{
+width:100%;height:180px;object-fit:cover;border-radius:10px
+}
+.price{font-size:27px;color:#c084fc;margin:15px 0}
+form{max-width:550px;margin:auto;background:#191929;padding:30px;border-radius:15px}
+input,select,textarea{
+width:100%;padding:14px;margin:10px 0;
+background:#29293b;color:white;border:1px solid #55416d;
+border-radius:7px;outline:none
+}
+textarea{height:100px;resize:vertical}
+footer{text-align:center;background:#080812;padding:30px;color:#aaa}
+footer span{color:#a855f7}
+@media(max-width:700px){
+header{justify-content:center}
+nav{justify-content:center}
+.hero{padding:35px 22px}
+.hero h1{font-size:37px}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<div class="logo">✦ META IT SCHOOL</div>
+
+<nav>
+<a href="#home" onclick="showPage('home')" class="active">HOME</a>
+<a href="#courses" onclick="showPage('courses')">COURSES</a>
+<a href="#teachers" onclick="showPage('teachers')">TEACHERS</a>
+<a href="#students" onclick="showPage('students')">STUDENTS</a>
+<a href="#pricing" onclick="showPage('pricing')">PRICING</a>
+<a href="#contact" onclick="showPage('contact')">CONTACT</a>
+</nav>
+</header>
+
+<!-- HOME -->
+
+<div class="page active" id="home">
+
+<section class="hero">
+<div class="hero-content">
+<h1>Kelajagingizni <span>IT bilan yarating!</span></h1>
+<p>
+META IT SCHOOL — zamonaviy texnologiyalar,
+dasturlash va IT kasblarini o'rganish markazi.
+Biz bilan kelajak sari birinchi qadamni tashlang!
+</p>
+<button class="btn" onclick="showPage('courses')">
+Kurslarni ko'rish →
+</button>
+</div>
+</section>
+
+<div class="container">
+<h2>Nega aynan <span>META IT SCHOOL?</span></h2>
+
+<div class="cards">
+<div class="card">
+<div class="icon">💻</div>
+<h3>Zamonaviy ta'lim</h3>
+<p>Eng yangi texnologiyalar asosida darslar.</p>
+</div>
+
+<div class="card">
+<div class="icon">👨‍🏫</div>
+<h3>Tajribali ustozlar</h3>
+<p>Professional o'qituvchilar bilan ta'lim.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏆</div>
+<h3>Amaliy loyihalar</h3>
+<p>Haqiqiy loyihalar yaratish imkoniyati.</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- COURSES -->
+
+<div class="page" id="courses">
+<h2>BIZNING <span>KURSLAR</span></h2>
+
+<div class="cards">
+<div class="card">
+<div class="icon">🌐</div>
+<h3>Frontend Development</h3>
+<p>HTML, CSS, JavaScript va React orqali sayt yaratish.</p>
+<button class="btn" onclick="showPage('contact')">Yozilish</button>
+</div>
+
+<div class="card">
+<div class="icon">🐍</div>
+<h3>Python</h3>
+<p>Python dasturlash tilini noldan o'rganing.</p>
+<button class="btn" onclick="showPage('contact')">Yozilish</button>
+</div>
+
+<div class="card">
+<div class="icon">⚙️</div>
+<h3>Backend Development</h3>
+<p>Server, API va ma'lumotlar bazasi bilan ishlash.</p>
+<button class="btn" onclick="showPage('contact')">Yozilish</button>
+</div>
+
+<div class="card">
+<div class="icon">🎨</div>
+<h3>UI/UX Design</h3>
+<p>Figma orqali zamonaviy dizayn yaratish.</p>
+<button class="btn" onclick="showPage('contact')">Yozilish</button>
+</div>
+</div>
+</div>
+
+<!-- TEACHERS -->
+
+<div class="page" id="teachers">
+<h2>BIZNING <span>USTOZLAR</span></h2>
+
+<div class="cards">
+<div class="card teacher">
+<img src="https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=500">
+<h3>Frontend Teacher</h3>
+<p>HTML, CSS, JavaScript mutaxassisi.</p>
+</div>
+
+<div class="card teacher">
+<img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=500">
+<h3>Python Teacher</h3>
+<p>Python va Backend mutaxassisi.</p>
+</div>
+
+<div class="card teacher">
+<img src="https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?w=500">
+<h3>Design Teacher</h3>
+<p>UI/UX va grafik dizayn mutaxassisi.</p>
+</div>
+</div>
+</div>
+
+<!-- STUDENTS -->
+
+<div class="page" id="students">
+<h2>BIZNING <span>O'QUVCHILAR</span></h2>
+
+<div class="cards">
+<div class="card">
+<div class="icon">👨‍💻</div>
+<h3>Web Developers</h3>
+<p>O'quvchilarimiz zamonaviy web loyihalar yaratishadi.</p>
+</div>
+
+<div class="card">
+<div class="icon">🚀</div>
+<h3>Young Programmers</h3>
+<p>Yosh dasturchilar yangi g'oyalarni amalga oshirishadi.</p>
+</div>
+
+<div class="card">
+<div class="icon">🏅</div>
+<h3>Our Achievements</h3>
+<p>Tanlovlar va loyihalarda qatnashish imkoniyati.</p>
+</div>
+</div>
+</div>
+
+<!-- PRICING -->
+
+<div class="page" id="pricing">
+<h2>KURS <span>NARXLARI</span></h2>
+
+<div class="cards">
+<div class="card">
+<h3>STARTER</h3>
+<div class="price">500 000 so'm</div>
+<p>• Haftasiga 3 kun</p>
+<p>• Amaliy mashg'ulotlar</p>
+<p>• Boshlang'ich ta'lim</p>
+<br>
+<button class="btn" onclick="showPage('contact')">Tanlash</button>
+</div>
+
+<div class="card">
+<h3>STANDARD</h3>
+<div class="price">700 000 so'm</div>
+<p>• Haftasiga 3 kun</p>
+<p>• Amaliy loyihalar</p>
+<p>• Ustoz yordami</p>
+<br>
+<button class="btn" onclick="showPage('contact')">Tanlash</button>
+</div>
+
+<div class="card">
+<h3>PREMIUM</h3>
+<div class="price">900 000 so'm</div>
+<p>• Individual yordam</p>
+<p>• Maxsus loyihalar</p>
+<p>• Qo'shimcha mashg'ulotlar</p>
+<br>
+<button class="btn" onclick="showPage('contact')">Tanlash</button>
+</div>
+</div>
+</div>
+
+<!-- CONTACT -->
+
+<div class="page" id="contact">
+<h2>BIZ BILAN <span>BOG'LANING</span></h2>
+
+<form onsubmit="sendForm(event)">
+<input type="text" placeholder="Ismingiz" required>
+<input type="tel" placeholder="Telefon raqamingiz" required>
+
+<select required>
+<option value="">Kursni tanlang</option>
+<option>Frontend Development</option>
+<option>Python</option>
+<option>Backend Development</option>
+<option>UI/UX Design</option>
+</select>
+
+<textarea placeholder="Xabaringiz"></textarea>
+
+<button class="btn" type="submit">YUBORISH</button>
+</form>
+
+</div>
+
+<footer>
+<h2>✦ META <span>IT SCHOOL</span></h2>
+<p>Kelajak IT bilan boshlanadi!</p>
+<p>© 2026 META IT SCHOOL</p>
+</footer>
+
+<script>
+
+function showPage(page){
+
+document.querySelectorAll('.page').forEach(function(p){
+p.classList.remove('active');
+});
+
+document.getElementById(page).classList.add('active');
+
+document.querySelectorAll('nav a').forEach(function(a){
+a.classList.remove('active');
+
+if(a.getAttribute('href') === '#'+page){
+a.classList.add('active');
+}
+});
+
+history.pushState(null,'','#'+page);
+window.scrollTo(0,0);
+}
+
+window.addEventListener('load',function(){
+let page=location.hash.replace('#','');
+if(document.getElementById(page)){
+showPage(page);
+}
+});
+
+window.addEventListener('popstate',function(){
+let page=location.hash.replace('#','') || 'home';
+if(document.getElementById(page)){
+showPage(page);
+}
+});
+
+function sendForm(event){
+event.preventDefault();
+alert("Rahmat! Ma'lumotlaringiz qabul qilindi.");
+event.target.reset();
+}
+
+</script>
+
+</body>
+</html>
